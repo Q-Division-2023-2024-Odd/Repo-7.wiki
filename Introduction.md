@@ -2,8 +2,10 @@
 ## Course project data
 ### Student information
 Welcome to EE project
-![Automated toy](https://thumbs.dreamstime.com/z/silver-automatic-toy-robot-isolated-white-background-47169974.jpg)
+|Sl no.|Student name|Student USN|
+|------|------------|-----------|
+|1|Sakshi Joshi|01FE23BEC257|
+|3|Sudeep Reddy|01FE23BCI101|
+|4|Bandu Chavan|01FE23BCI100|
+|5|Govindgouda|01FE23BEC282|
 
-1.   Student's Roll No. 
-1.   Students USN
-1.   Students DoB
