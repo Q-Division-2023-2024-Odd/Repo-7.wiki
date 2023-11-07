@@ -13,7 +13,20 @@
 |7.|Legs| Nylon rods | 15*15cm | 2 | - | 
 | |     | Acrylic sheet | 10*10cm | 2 | 
 |8.| DC motor | Of the shell components (OTS) | 12V 10RPM | 1 | - |
+|7.|Micro servo motor- SG 90|off the shelf (OTS) component|5gm-cm 180 degrees|No |
+|8.|Micro controller|off the shelf (OTS) component|Arduino Mega 2560|No|
+|9.|Motor driver|off the shelf (OTS) component|Relay-double channel 5V|2| No |
+10
+Jumper wires
+off the shelf (OTS) component
+M-M
+20
 
+11
+Jumper wires
+off the shelf (OTS) component
+M-F
+20
 
 
 
