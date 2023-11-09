@@ -15,13 +15,13 @@
 |8.| hinges| steel|5cm*5cm|2|-|
 |9.|Nuts|steel|1cm|15|-|
 |10.|Bolts|steel|1cm|15|-|
-|11.|
-|11.| DC motor | Off the shell components (OTS) | 12V 10RPM | 1 | - |
-|12.|Micro servo motor- SG 90|off the shelf (OTS) component|5gm-cm 180 degrees|1 |
-|13.|Micro controller|off the shelf (OTS) component|Arduino Mega 2560|1|
-|14.|Motor driver|off the shelf (OTS) component|Relay-double channel 5V|2| - |
-|15.|Jumper wires|off the shelf (OTS) component|M-M|20|-|
-|16.|Jumper wires|off the shelf (OTS) component|M-F|20|-|
+|11.|Gears|acrylic shhet|10cm*10cm|2|Laser cutting|
+|12.| DC motor | Off the shell components (OTS) | 12V 10RPM | 1 | - |
+|13.|Micro servo motor- SG 90|off the shelf (OTS) component|5gm-cm 180 degrees|1 |
+|14.|Micro controller|off the shelf (OTS) component|Arduino Mega 2560|1|
+|15.|Motor driver|off the shelf (OTS) component|Relay-double channel 5V|2| - |
+|16.|Jumper wires|off the shelf (OTS) component|M-M|20|-|
+|17.|Jumper wires|off the shelf (OTS) component|M-F|20|-|
 
 
 
